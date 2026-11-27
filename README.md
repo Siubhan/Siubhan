@@ -2,7 +2,7 @@
 
 <div align="center">
 
-💻 System analyst • Python dev &nbsp;|&nbsp; 📖 Software design &nbsp;|&nbsp; 🎮 Art • Code • Games • Anime 
+💻 System analyst • Python dev &nbsp;|&nbsp; 📖 Software design &nbsp;|&nbsp; 🎮 Art • Code • Games • Anime
 
 </div>
 
@@ -20,8 +20,14 @@
 
 ---
 
-## 🍃 Pet Projects
+## 📱 Telegram Mini Apps
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| 🎮 [Friday](https://t.me/untilFridayBot) | Satirical developer life simulator with skill trees, career events and workspace upgrades. | Python, FastAPI, aiogram, JS | Private beta |
+| 🌸 [Kana Trainer](https://t.me/KanaTrainerAppBot) | Interactive hiragana and katakana practice with progress tracking. | React, TypeScript, Vite | In development |
 
+---
+## 🍃 Pet Projects
 | Project                                                       | Description                                                            | Stack         |
 |---------------------------------------------------------------|------------------------------------------------------------------------|---------------|
 | [GUI MultiParser](https://github.com/Siubhan/MultiParser_GUI) | Desktop Web Scraper, JSON-history of collection                        | Python, PyQt6 |
@@ -31,11 +37,8 @@
 | [Gesture FX](https://github.com/Siubhan/Gesture_capture) | Real-time gesture recognition with camera-triggered animations, face effects and sound | Python, OpenCV, MediaPipe, Pytest |
 | [Procrastination Alert](https://github.com/Siubhan/Procrastination_alert) | Local webcam-based procrastination detector: gaze tracking and phone detection with real-time audio/visual alerts | Python, OpenCV, MediaPipe, YOLO, Pytest |
 | [Trip Planner](https://github.com/Siubhan/Trip_planner) | Travel planning service that aggregates weather forecasts, currency exchange rates, country information, and points of interest from external APIs. Features asynchronous requests, caching, and graceful handling of partial failures. | Python, AsyncIO, REST API, Pytest |
-
 ---
-
 ## 🧩 Skills & Interests
-
 | Area | Topics |
 |---|---|
 | System Analysis | Requirements Engineering, Functional & Non-functional Requirements, Use Cases, User Stories |
@@ -47,8 +50,6 @@
 | Development | Python, JavaScript |
 | Quality Assurance | Pytest, Mocking, API Testing |
 | Tools | Git, GitHub, Postman, draw.io |
-
 ---
-
 ## 📧 Contacts
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ancient.aden@gmail.com)
