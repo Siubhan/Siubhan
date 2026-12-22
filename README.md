@@ -23,7 +23,8 @@
 ## 📱 Telegram Mini Apps
 | Project | Description | Stack | Status |
 |---|---|---|---|
-| 🎮 [Friday](https://t.me/untilFridayBot) | Satirical developer life simulator with skill trees, career events and workspace upgrades. | Python, FastAPI, aiogram, JS | Private beta |
+| 🎮 [Friday](https://t.me/untilFridayBot) | Satirical developer life simulator with skill trees, career events and workspace upgrades. | Python, FastAPI, aiogram, JS | Open beta |
+| ☗ [Shogi 42](https://t.me/playshogi_bot) | Japanese chess for two players, with local play and private online rooms. | Python, FastAPI, WebSocket, SQLite, JS | In development |
 | 🌸 [Kana Trainer](https://t.me/KanaTrainerAppBot) | Interactive hiragana and katakana practice with progress tracking. | React, TypeScript, Vite | In development |
 
 ---
