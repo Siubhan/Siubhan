@@ -38,6 +38,7 @@
 | [Gesture FX](https://github.com/Siubhan/Gesture_capture) | Real-time gesture recognition with camera-triggered animations, face effects and sound | Python, OpenCV, MediaPipe, Pytest |
 | [Procrastination Alert](https://github.com/Siubhan/Procrastination_alert) | Local webcam-based procrastination detector: gaze tracking and phone detection with real-time audio/visual alerts | Python, OpenCV, MediaPipe, YOLO, Pytest |
 | [Trip Planner](https://github.com/Siubhan/Trip_planner) | Travel planning service that aggregates weather forecasts, currency exchange rates, country information, and points of interest from external APIs. Features asynchronous requests, caching, and graceful handling of partial failures. | Python, AsyncIO, REST API, Pytest |
+| [Auto Service (Course Project)](https://github.com/Siubhan/WEB_auto_install) | Automotive accessories installation management: requirements, relational data model, appointment scheduling, stock reservation and order processing. | Python, Flask, SQLite, Pandas, JavaScript |
 ---
 ## 🧩 Skills & Interests
 | Area | Topics |
