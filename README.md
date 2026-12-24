@@ -28,6 +28,18 @@
 | 🌸 [Kana Trainer](https://t.me/KanaTrainerAppBot) | Interactive hiragana and katakana practice with progress tracking. | React, TypeScript, Vite | In development |
 
 ---
+## 🏗️ Systems Analysis Cases
+
+Requirements, BPMN, ERD, OpenAPI contracts, acceptance scenarios and working prototypes.
+
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| [MedRoute](https://github.com/Siubhan/MedRoute) | Integration of independent medical information systems: patient referrals, partner appointment booking and exchange of examination results. | Python, FastAPI, PostgreSQL, OpenAPI | v1.0.0 |
+| [StockFlow](https://github.com/Siubhan/StockFlow) | Warehouse management: inventory, reservations, picking, transfers, stocktaking and concurrent transactions. | Python, FastAPI, PostgreSQL, OpenAPI | v0.1.0 |
+| [PayFlow](https://github.com/Siubhan/PayFlow) | Payment gateway prototype: authorization, capture, partial refunds, idempotency, double-entry ledger and reconciliation with a simulated provider. | Python, FastAPI, PostgreSQL, OpenAPI | v0.1.0 |
+
+---
+
 ## 🍃 Pet Projects
 | Project                                                       | Description                                                            | Stack         |
 |---------------------------------------------------------------|------------------------------------------------------------------------|---------------|
